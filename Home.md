@@ -6,3 +6,5 @@
 `brew install pipenv`
 4. azure cli install <br>
 `brew update && brew install azure-cli`
+5. htop install <br>
+`brew install htop`
