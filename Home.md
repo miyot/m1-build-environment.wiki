@@ -8,3 +8,9 @@
 `brew update && brew install azure-cli`
 5. htop install <br>
 `brew install htop`
+6. pyenv install <br>
+`brew install pyenv`
+`echo 'export PYENV_ROOT="$HOME/.pyenv"' >> ~/.zshrc`
+`echo 'export PATH="$PYENV_ROOT/bin:$PATH"' >> ~/.zshrc`
+`echo 'eval "$(pyenv init -)"' >> ~/.zshrc`
+`source ~/.zshrc`
