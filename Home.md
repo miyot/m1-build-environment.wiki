@@ -36,4 +36,5 @@ For pkg-config to find openssl@1.1 you may need to set:
 
 ==> unbound
 To have launchd start unbound now and restart at startup:
-  sudo brew services start unbound
+  sudo brew services start unbound <br>
+`brew uninstall pipenv pyenv azure-cli python@3.9 python@3.8` 
