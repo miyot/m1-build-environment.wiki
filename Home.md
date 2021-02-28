@@ -9,33 +9,16 @@
 5. htop install <br>
 `brew install htop`
 6. pyenv install <br>
-`brew install pyenv`
-`echo 'export PYENV_ROOT="$HOME/.pyenv"' >> ~/.zshrc`
-`echo 'export PATH="$PYENV_ROOT/bin:$PATH"' >> ~/.zshrc`
-`echo 'eval "$(pyenv init -)"' >> ~/.zshrc`
+`brew install pyenv`<br>
+`echo 'export PYENV_ROOT="$HOME/.pyenv"' >> ~/.zshrc`<br>
+`echo 'export PATH="$PYENV_ROOT/bin:$PATH"' >> ~/.zshrc`<br>
+`echo 'eval "$(pyenv init -)"' >> ~/.zshrc`<br>
 `source ~/.zshrc`
-A CA file has been bootstrapped using certificates from the system
-keychain. To add additional certificates, place .pem files in
-  /opt/homebrew/etc/openssl@1.1/certs
-
-and run
-  /opt/homebrew/opt/openssl@1.1/bin/c_rehash
-
-openssl@1.1 is keg-only, which means it was not symlinked into /opt/homebrew,
-because macOS provides LibreSSL.
-
-If you need to have openssl@1.1 first in your PATH, run:
-  echo 'export PATH="/opt/homebrew/opt/openssl@1.1/bin:$PATH"' >> ~/.zshrc
-
-For compilers to find openssl@1.1 you may need to set:
-  export LDFLAGS="-L/opt/homebrew/opt/openssl@1.1/lib"
-  export CPPFLAGS="-I/opt/homebrew/opt/openssl@1.1/include"
-
-For pkg-config to find openssl@1.1 you may need to set:
-  export PKG_CONFIG_PATH="/opt/homebrew/opt/openssl@1.1/lib/pkgconfig"
-
-==> unbound
-To have launchd start unbound now and restart at startup:
-  sudo brew services start unbound <br>
-7. .zshrc 消した
-`brew uninstall pipenv pyenv azure-cli python@3.9 python@3.8` 
+7. zshrc 消した
+`brew uninstall pipenv pyenv azure-cli python@3.9 python@3.8` <br>
+homebrewでpipenv入れるとPythonは3.9系も入る path上書きされて困るので削除 
+8. pipenv install <br>
+`python3 -m pip install pipenv` <br>
+`export PIPENV_VENV_IN_PROJECT=true` <br>
+`export PATH="$PATH:/Users/$(username)/Library/Python/3.8/bin` <br>
+pipenvのパスを通してvenv/ディレクトリをプロジェクト内に作るように変更
