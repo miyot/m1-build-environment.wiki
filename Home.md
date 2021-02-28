@@ -16,7 +16,7 @@
 `source ~/.zshrc`
 7. zshrc 消した
 `brew uninstall pipenv pyenv azure-cli python@3.9 python@3.8` <br>
-homebrewでpipenv入れるとPythonは3.9系も入る path上書きされて困るので削除 
+homebrewでpipenv入れるとPythonは3.9系も入る
 8. pipenv install <br>
 `python3 -m pip install pipenv` <br>
 `export PIPENV_VENV_IN_PROJECT=true` <br>
